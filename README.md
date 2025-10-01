@@ -10,7 +10,7 @@
 * _HTML5_
 * _CSS3_
 * _Bootstrap 5.3.0_
-* _Javascript & jQuery {OOP}_
+* _Javascript & jQuery_
 
 
 ## Description
